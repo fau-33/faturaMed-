@@ -1,0 +1,18 @@
+/* Estilo para a fonte Inter */
+body {
+  font-family: "Inter", sans-serif;
+}
+/* Efeito de scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+/* Cor de destaque */
+.accent-color {
+  color: #2563eb;
+}
+.bg-accent-color {
+  background-color: #2563eb;
+}
+.border-accent-color {
+  border-color: #2563eb;
+}
