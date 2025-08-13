@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio - Faturamento de Convênios de Saúde</title>
+
+    <!-- Tailwind CSS para um design rápido e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Estilo para a fonte Inter */
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      /* Efeito de scroll suave */
+      html {
+        scroll-behavior: smooth;
+      }
+      /* Cor de destaque */
+      .accent-color {
+        color: #2563eb; /* Azul */
+      }
+      .bg-accent-color {
+        background-color: #2563eb;
+      }
+      .border-accent-color {
+        border-color: #2563eb;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Cabeçalho e Navegação -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <nav class="container mx-auto px-6 py-4">
+        <!-- Wrapper para Desktop e Mobile -->
+        <div class="flex justify-between items-center">
+          <!-- Wrapper para Desktop Nav -->
+          <div class="hidden md:flex w-full items-center">
+            <!-- Logo -->
+            <div class="flex-1">
+              <h1 class="text-xl md:text-2xl font-bold accent-color">
+                FaturaMed
+              </h1>
+            </div>
+
+            <!-- Links Centrados -->
+            <div class="flex-shrink-0">
+              <div class="flex space-x-8">
+                <a
+                  href="#sobre"
+                  class="text-gray-600 hover:accent-color transition duration-300"
+                  >Sobre Nós</a
+                >
+                <a
+                  href="#servicos"
+                  class="text-gray-600 hover:accent-color transition duration-300"
+                  >Serviços</a
+                >
+                <a
+                  href="#resultados"
+                  class="text-gray-600 hover:accent-color transition duration-300"
+                  >Resultados</a
+                >
+              </div>
+            </div>
+
+            <!-- Botão de Contato -->
+            <div class="flex-1 flex justify-end">
+              <a
+                href="#contato"
+                class="bg-accent-color text-white px-4 py-2 rounded-lg hover:opacity-90 transition duration-300"
+                >Contato</a
+              >
+            </div>
+          </div>
+
+          <!-- Navegação Mobile -->
+          <div class="md:hidden flex w-full justify-between items-center">
+            <h1 class="text-xl font-bold accent-color">FaturaMed</h1>
+            <button id="mobile-menu-button" class="">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+      <!-- Menu Mobile Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white">
+        <a
+          href="#sobre"
+          class="block py-2 px-6 text-sm text-gray-600 hover:bg-gray-100"
+          >Sobre Nós</a
+        >
+        <a
+          href="#servicos"
+          class="block py-2 px-6 text-sm text-gray-600 hover:bg-gray-100"
+          >Serviços</a
+        >
+        <a
+          href="#resultados"
+          class="block py-2 px-6 text-sm text-gray-600 hover:bg-gray-100"
+          >Resultados</a
+        >
+        <a
+          href="#contato"
+          class="block py-2 px-6 text-sm text-gray-600 hover:bg-gray-100"
+          >Contato</a
+        >
+      </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <main class="container mx-auto px-6 py-16 md:py-24 text-center">
+      <h2 class="text-3xl md:text-5xl font-bold text-gray-900 leading-tight">
+        Terceirize seu Faturamento com segurança e eficiência.
+      </h2>
+      <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+        Maximizamos seus recebimentos e reduzimos glosas com um processo de
+        faturamento eficiente, transparente e especializado.
+      </p>
+      <a
+        href="#servicos"
+        class="mt-8 inline-block bg-accent-color text-white font-bold px-8 py-3 rounded-lg text-lg hover:opacity-90 transition duration-300"
+      >
+        Conheça Nossas Soluções
+      </a>
+    </main>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="bg-white py-16 md:py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h3 class="text-3xl font-bold">Sobre Nós</h3>
+          <p class="text-gray-600 mt-2">
+            Sua parceira estratégica em faturamento médico.
+          </p>
+        </div>
+        <div class="max-w-4xl mx-auto text-center text-gray-700">
+          <p>
+            Com mais de 10 anos de experiência no mercado, a FaturaMed é
+            especialista em gestão de faturamento para clínicas, hospitais e
+            consultórios. Nossa missão é simplificar a complexidade do
+            faturamento de convênios, permitindo que você foque no mais
+            importante: o cuidado com seus pacientes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="py-16 md:py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h3 class="text-3xl font-bold">Nossos Serviços</h3>
+          <p class="text-gray-600 mt-2">
+            Soluções completas para o seu faturamento.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card de Serviço 1 -->
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <h4 class="text-xl font-bold mb-4">Gestão de Contas Médicas</h4>
+            <p class="text-gray-600">
+              Processamento completo das contas, desde a elegibilidade do
+              paciente até o envio para as operadoras.
+            </p>
+          </div>
+          <!-- Card de Serviço 2 -->
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <h4 class="text-xl font-bold mb-4">Análise e Recurso de Glosas</h4>
+            <p class="text-gray-600">
+              Identificação, análise e elaboração de recursos para glosas,
+              recuperando valores e evitando perdas.
+            </p>
+          </div>
+          <!-- Card de Serviço 3 -->
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <h4 class="text-xl font-bold mb-4">Relatórios e Indicadores</h4>
+            <p class="text-gray-600">
+              Fornecimento de relatórios detalhados com indicadores de
+              performance para uma gestão transparente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Resultados -->
+    <section id="resultados" class="bg-blue-50 py-16 md:py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h3 class="text-3xl font-bold">Resultados que Geramos</h3>
+          <p class="text-gray-600 mt-2">
+            Números que comprovam nossa eficiência.
+          </p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-8 text-center">
+          <div class="bg-white p-6 rounded-lg shadow-md w-60">
+            <p class="text-4xl font-bold accent-color">98%</p>
+            <p class="text-gray-600 mt-2">de Taxa de Aprovação no 1º Envio</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md w-60">
+            <p class="text-4xl font-bold accent-color">-35%</p>
+            <p class="text-gray-600 mt-2">de Redução no Índice de Glosas</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md w-60">
+            <p class="text-4xl font-bold accent-color">+20%</p>
+            <p class="text-gray-600 mt-2">de Aumento no Faturamento Médio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="bg-white py-16 md:py-20">
+      <div class="container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold">Entre em Contato</h3>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+          Estamos prontos para entender suas necessidades e oferecer a melhor
+          solução. Fale conosco e solicite uma proposta.
+        </p>
+        <div class="mt-8">
+          <p class="text-lg"><strong>Email:</strong> tatianesfelix@gmail.com</p>
+          <p class="text-lg mt-2"><strong>Telefone:</strong> (71) 99137-2814</p>
+        </div>
+        <a
+          href="https://wa.me/5571991372814"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-8 inline-flex items-center justify-center bg-green-500 text-white font-bold px-6 py-3 rounded-lg text-lg hover:bg-green-600 transition duration-300"
+        >
+          <svg
+            class="w-6 h-6 mr-2"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+            />
+          </svg>
+          <span>Chamar no WhatsApp</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-white py-6">
+      <div class="container mx-auto px-6 text-center">
+        <p>&copy; 2024 FaturaMed. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Script para o menu mobile
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuButton.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Fecha o menu mobile ao clicar em um link
+      const mobileMenuLinks = mobileMenu.getElementsByTagName("a");
+      for (let link of mobileMenuLinks) {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      }
+    </script>
+  </body>
+</html>
