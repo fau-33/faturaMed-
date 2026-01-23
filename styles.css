@@ -1,18 +1,129 @@
-/* Estilo para a fonte Inter */
-body {
-  font-family: "Inter", sans-serif;
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  --primary: #003b5c; /* Deep Navy */
+  --secondary: #00a88f; /* Medical Teal */
+  --accent: #ebf2f1;
+  --text-dark: #1a1a1a;
+  --text-muted: #4b5563;
 }
-/* Efeito de scroll suave */
+
 html {
   scroll-behavior: smooth;
 }
-/* Cor de destaque */
-.accent-color {
-  color: #2563eb;
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text-dark);
+  background-color: #f9fafb;
 }
-.bg-accent-color {
-  background-color: #2563eb;
+
+h1,
+h2,
+h3,
+h4,
+.brand-font {
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
-.border-accent-color {
-  border-color: #2563eb;
+
+.bg-primary {
+  background-color: var(--primary);
+}
+.text-primary {
+  color: var(--primary);
+}
+.bg-secondary {
+  background-color: var(--secondary);
+}
+.text-secondary {
+  color: var(--secondary);
+}
+
+.glass-header {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #003b5c 0%, #005a8d 100%);
+}
+
+.btn-primary {
+  background: var(--secondary);
+  color: white;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px 0 rgba(0, 168, 143, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 168, 143, 0.4);
+  filter: brightness(1.1);
+}
+
+.card-hover {
+  transition: all 0.4s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.custom-shadow {
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.border-gradient {
+  border: 2px solid transparent;
+  background-image:
+    linear-gradient(white, white),
+    linear-gradient(to right, var(--primary), var(--secondary));
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.bg-dark-premium {
+  background: radial-gradient(circle at top left, #0d1b2a 0%, #000814 100%);
+}
+
+.text-gold {
+  background: linear-gradient(
+    to right,
+    #bf953f,
+    #fcf6ba,
+    #b38728,
+    #fbf5b7,
+    #aa771c
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.floating-whatsapp {
+  animation: pulse-whatsapp 2s infinite;
+}
+
+@keyframes pulse-whatsapp {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
 }
